@@ -1,0 +1,4 @@
+group,binsize,max_state,records,replacement_cost,maintenance_linear,maintenance_quadratic,log_likelihood,iterations
+t8h203,5000,90,3360,11.523096,0.000909,0.000000,-131.894614,67
+a530875,5000,110,4329,10.183223,0.000454,0.000000,-163.580707,72
+g870,5000,80,375,43.428571,0.001000,0.000000,0.000000,19
